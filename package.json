@@ -4,7 +4,7 @@
   "description": "uni-app中自定义二维码扫码界面 app端专用，适配多语言",
   "main": "main.js",
   "dependencies": {
-    "vue-i18n": "^8.15.3"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {},
   "scripts": {
